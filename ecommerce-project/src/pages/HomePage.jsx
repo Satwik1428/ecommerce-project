@@ -179,3 +179,4 @@ export function HomePage()
     </>
     )
 }
+//routing lets us to create multiple pages in 1 HTML file for our project
